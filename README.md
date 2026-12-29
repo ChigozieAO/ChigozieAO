@@ -32,7 +32,7 @@ More of my web projects are on my [previous account](https://github.com/Anthony-
 
 ### Background
 
-B.Eng in Electronics and Computer Engineering, Nnamdi Azikiwe University. Currently an electrical engineering intern in Lagos, working on commercial and residential projects.
+B.Eng in Electronics and Computer Engineering, Nnamdi Azikiwe University. Currently Assistant Lead Electrical Engineer at NIF Integrated Services in Lagos, working on commercial and residential projects.
 
 [Connect with me on LinkedIn](https://linkedin.com/in/obiako-anthony)
 <!--
